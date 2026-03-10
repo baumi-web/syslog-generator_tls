@@ -5,7 +5,7 @@ An RFC5424 syslog generator with added TLS support. Adapted from phxntninja/sysl
 While the original script provided a great foundation for simulating syslog traffic, this version introduces the following key enhancements:
 
 - **TLS Support:** Added the ability to send logs over encrypted connections using server and root certificates.
-- **Direct Ingestion Testing:** Optimized for environments (like GNS3) where network devices struggle to send reliable encrypted telemetry, allowing you to bypass intermediate nodes like rsyslog.
+- **Direct Ingestion Testing:** Optimized for virtual environments where network devices struggle to send reliable encrypted telemetry, allowing you to bypass intermediate nodes like rsyslog.
 
 ## Usage
 ### Requirements
