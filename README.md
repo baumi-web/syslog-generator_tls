@@ -36,7 +36,7 @@ openssl x509 -req -in alloy.csr \
   -out alloy.crt \
   -days 1825 -sha256
 ```
-** Feature: Enhanced Log Readability**
+**Feature: Enhanced Log Readability**<br>
 The generator automatically maps numeric syslog severities to human-readable tags within the message body:
 
 3 -> `[ERROR]`<br>
